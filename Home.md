@@ -1,1 +1,1 @@
-Welcome to the RSS-Translator wiki!
+Wiki还在完善中，请查看右边的栏目，并选择对应内容
